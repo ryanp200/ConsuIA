@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+body{
+    background: linear-gradient(95deg, #1a1a2e 0%, #162447 50%, #1f4068 100%);
+}
+.titulo-fase{
+    font-family: "Sansation", sans-serif;
+    color: #78ddcc;
+    text-shadow: 0 0 20px #78ddcc8e, 0 0 40px #78ddcc8e;
+    font-size: 4em;
+    text-align: center;
+    margin-top: 2em;
+    text-transform: uppercase;
+}
+
+.texto-escrever{
+    font-family: "Nunito", sans-serif;
+    color: #ffffff;
+    font-size: 1.5em;
+    text-align: center;
+    margin: 2em auto;
+    width: 50%;
+    line-height: 1.5em;
+}
+
+.escolhas {
+    margin-top: 2em;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.escolhas button {
+    padding: 1em 2em;
+    font-size: 1.1em;
+    border-radius: 0.5em;
+    border: none;
+    cursor: pointer;
+    background-color: #78ddcc;
+    color: #1a1a2e;
+    font-weight: bold;
+    transition: 0.2s;
+    width: 500px;
+}
+
+.escolhas button:hover {
+    background-color: #52b8a9;
+}
+
+.pontuacao {
+    margin-top: 1.5em;
+    font-size: 1.2em;
+    color: #dee2b8;
+}
